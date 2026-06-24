@@ -1,0 +1,1686 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BEST-OPTOM — Оптовый склад запчастей для смартфонов</title>
+<meta name="description" content="BEST-OPTOM — оптовый склад запчастей для мобильных устройств. Дисплеи, АКБ, камеры, корпуса, шлейфы, микрофоны, зарядные порты. Более 8000 позиций, отправка в день заказа.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg: #f8f9fb;
+  --surface: #ffffff;
+  --surface2: #f1f4f8;
+  --border: #e4e8ef;
+  --text: #111827;
+  --text2: #6b7280;
+  --text3: #9ca3af;
+  --accent: #16a34a;
+  --accent-light: #f0fdf4;
+  --accent-hover: #15803d;
+  --danger: #ef4444;
+  --warning: #f59e0b;
+  --success: #10b981;
+  --tg: #229ed9;
+  --radius: 12px;
+  --radius-sm: 8px;
+  --shadow: 0 1px 3px rgba(0,0,0,.06), 0 4px 16px rgba(0,0,0,.06);
+  --shadow-hover: 0 4px 12px rgba(0,0,0,.08), 0 12px 32px rgba(0,0,0,.1);
+}
+
+*, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  font-size: 15px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ─── HEADER ─── */
+header {
+  background: #0d1117;
+  position: sticky;
+  top: 0;
+  z-index: 200;
+  border-bottom: 1px solid rgba(255,255,255,.06);
+}
+
+.header-inner {
+  max-width: 1440px;
+  margin: auto;
+  padding: 14px 24px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: -.5px;
+  white-space: nowrap;
+}
+
+.logo span { color: #22c55e; }
+
+.header-search {
+  flex: 1;
+  position: relative;
+  max-width: 520px;
+}
+
+.header-search input {
+  width: 100%;
+  padding: 10px 16px 10px 42px;
+  background: rgba(255,255,255,.08);
+  border: 1px solid rgba(255,255,255,.12);
+  border-radius: var(--radius-sm);
+  color: #fff;
+  font-size: 14px;
+  font-family: inherit;
+  outline: none;
+  transition: .2s;
+}
+
+.header-search input::placeholder { color: rgba(255,255,255,.35); }
+.header-search input:focus { background: rgba(255,255,255,.12); border-color: rgba(255,255,255,.25); }
+
+.search-icon {
+  position: absolute;
+  left: 13px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: rgba(255,255,255,.35);
+  font-size: 16px;
+  pointer-events: none;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-left: auto;
+}
+
+.btn-tg {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--tg);
+  color: #fff;
+  padding: 10px 18px;
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: opacity .2s;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.btn-tg:hover { opacity: .88; }
+
+/* ─── NAV BAR ─── */
+.navbar {
+  background: #161b22;
+  border-bottom: 1px solid rgba(255,255,255,.06);
+  overflow-x: auto;
+}
+
+.navbar-inner {
+  max-width: 1440px;
+  margin: auto;
+  padding: 0 24px;
+  display: flex;
+  gap: 2px;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 12px 16px;
+  color: rgba(255,255,255,.55);
+  font-size: 13px;
+  font-weight: 500;
+  white-space: nowrap;
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  transition: .2s;
+  background: none;
+  border-top: none;
+  border-left: none;
+  border-right: none;
+  font-family: inherit;
+}
+
+.nav-item:hover { color: #fff; }
+.nav-item.active { color: #fff; border-bottom-color: #16a34a; }
+.nav-icon { font-size: 16px; }
+
+/* ─── HERO ─── */
+.hero {
+  background: linear-gradient(135deg, #0d1117 0%, #0f1f14 50%, #0d1117 100%);
+  padding: 64px 24px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 800px 400px at 70% 50%, rgba(22,163,74,.12) 0%, transparent 70%);
+}
+
+.hero-inner {
+  max-width: 1440px;
+  margin: auto;
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.hero-tag {
+  display: inline-block;
+  background: rgba(34,197,94,.15);
+  color: #86efac;
+  border: 1px solid rgba(59,130,246,.25);
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .5px;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.hero h1 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 44px;
+  font-weight: 700;
+  color: #fff;
+  line-height: 1.15;
+  letter-spacing: -.5px;
+  margin-bottom: 16px;
+}
+
+.hero h1 em {
+  font-style: normal;
+  color: #16a34a;
+}
+
+.hero-sub {
+  color: rgba(255,255,255,.55);
+  font-size: 17px;
+  line-height: 1.65;
+  margin-bottom: 28px;
+  max-width: 460px;
+}
+
+.hero-cta {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #16a34a;
+  color: #fff;
+  padding: 13px 24px;
+  border-radius: var(--radius-sm);
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background .2s;
+}
+
+.btn-primary:hover { background: #15803d; }
+
+.btn-outline {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255,255,255,.08);
+  color: #fff;
+  padding: 13px 24px;
+  border-radius: var(--radius-sm);
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  border: 1px solid rgba(255,255,255,.15);
+  cursor: pointer;
+  font-family: inherit;
+  transition: background .2s;
+}
+
+.btn-outline:hover { background: rgba(255,255,255,.13); }
+
+.hero-stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.stat-card {
+  background: rgba(255,255,255,.05);
+  border: 1px solid rgba(255,255,255,.08);
+  border-radius: var(--radius);
+  padding: 20px;
+}
+
+.stat-num {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  color: #fff;
+  line-height: 1;
+  margin-bottom: 4px;
+}
+
+.stat-num span { color: #16a34a; }
+.stat-label { color: rgba(255,255,255,.45); font-size: 13px; }
+
+/* ─── TRUST BAR ─── */
+.trust-bar {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+
+.trust-inner {
+  max-width: 1440px;
+  margin: auto;
+  padding: 0 24px;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.trust-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 18px 24px;
+  flex: 1;
+  min-width: 200px;
+  border-right: 1px solid var(--border);
+}
+
+.trust-item:last-child { border-right: none; }
+
+.trust-icon {
+  width: 38px;
+  height: 38px;
+  background: var(--accent-light);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+.trust-text strong {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.trust-text span {
+  font-size: 12px;
+  color: var(--text2);
+}
+
+/* ─── BRANDS ─── */
+.brands-section {
+  background: var(--surface);
+  padding: 24px;
+  border-bottom: 1px solid var(--border);
+}
+
+.brands-inner {
+  max-width: 1440px;
+  margin: auto;
+}
+
+.brands-label {
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: .8px;
+  color: var(--text3);
+  margin-bottom: 16px;
+}
+
+.brands-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.brand-pill {
+  padding: 6px 14px;
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text2);
+  cursor: pointer;
+  transition: .2s;
+}
+
+.brand-pill:hover, .brand-pill.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+
+/* ─── LAYOUT ─── */
+.main-layout {
+  max-width: 1440px;
+  margin: 24px auto;
+  padding: 0 24px;
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+/* ─── SIDEBAR ─── */
+.sidebar {
+  width: 260px;
+  flex-shrink: 0;
+  position: sticky;
+  top: 110px;
+}
+
+.sidebar-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px;
+  margin-bottom: 16px;
+}
+
+.sidebar-title {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .8px;
+  color: var(--text3);
+  margin-bottom: 14px;
+}
+
+.cat-btn {
+  width: 100%;
+  padding: 9px 12px;
+  margin-bottom: 4px;
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  background: none;
+  text-align: left;
+  font-size: 14px;
+  font-family: inherit;
+  color: var(--text2);
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  transition: .15s;
+}
+
+.cat-btn:hover { background: var(--surface2); color: var(--text); }
+.cat-btn.active { background: var(--accent-light); color: var(--accent); font-weight: 600; border-color: rgba(22,163,74,.15); }
+.cat-icon { font-size: 16px; }
+.cat-count { margin-left: auto; font-size: 12px; color: var(--text3); }
+.cat-btn.active .cat-count { color: #86efac; }
+
+.filter-row { margin-bottom: 12px; }
+.filter-label { font-size: 13px; font-weight: 500; margin-bottom: 6px; display: block; }
+
+.range-inputs { display: flex; gap: 8px; }
+.range-inputs input {
+  flex: 1; padding: 8px 10px; border: 1px solid var(--border);
+  border-radius: var(--radius-sm); font-size: 13px; font-family: inherit;
+  background: var(--surface2); outline: none;
+}
+.range-inputs input:focus { border-color: var(--accent); }
+
+.checkbox-list { display: flex; flex-direction: column; gap: 6px; }
+.checkbox-item { display: flex; align-items: center; gap: 8px; cursor: pointer; font-size: 13px; }
+.checkbox-item input[type=checkbox] { width: 15px; height: 15px; accent-color: var(--accent); cursor: pointer; }
+
+/* ─── CONTENT ─── */
+.content { flex: 1; min-width: 0; }
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.results-count { font-size: 14px; color: var(--text2); }
+.results-count strong { color: var(--text); }
+
+.toolbar-right { margin-left: auto; display: flex; gap: 10px; align-items: center; }
+
+.sort-select {
+  padding: 9px 14px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  font-size: 13px;
+  cursor: pointer;
+  font-family: inherit;
+  color: var(--text);
+  outline: none;
+}
+
+.view-toggle { display: flex; border: 1px solid var(--border); border-radius: var(--radius-sm); overflow: hidden; }
+.view-btn {
+  padding: 9px 12px;
+  background: var(--surface);
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+  transition: .15s;
+  color: var(--text2);
+}
+.view-btn.active { background: var(--accent); color: #fff; }
+
+/* ─── PRODUCTS GRID ─── */
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.products.list-view {
+  grid-template-columns: 1fr;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  transition: box-shadow .25s, transform .25s;
+  cursor: pointer;
+}
+
+.card:hover {
+  box-shadow: var(--shadow-hover);
+  transform: translateY(-3px);
+}
+
+.card-media {
+  position: relative;
+  overflow: hidden;
+  background: var(--surface2);
+}
+
+.card-media img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+  transition: transform .4s;
+}
+
+.card:hover .card-media img { transform: scale(1.05); }
+
+.badge {
+  position: absolute;
+  padding: 4px 9px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 700;
+  color: #fff;
+  z-index: 2;
+}
+
+.badge-hit { top: 10px; left: 10px; background: var(--warning); }
+.badge-discount { top: 10px; right: 10px; background: var(--danger); }
+.badge-new { top: 10px; left: 10px; background: var(--success); }
+
+.card-body { padding: 14px; }
+
+.card-cat {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: .5px;
+  color: var(--accent);
+  margin-bottom: 4px;
+}
+
+.card-body h3 {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--text);
+  margin-bottom: 6px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.card-desc {
+  font-size: 12px;
+  color: var(--text2);
+  line-height: 1.5;
+  margin-bottom: 8px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 8px;
+}
+
+.stars { display: inline-flex; gap: 1px; }
+.star { font-size: 12px; color: #d1d5db; }
+.star.filled { color: var(--warning); }
+.rating-num { font-size: 12px; font-weight: 600; color: var(--text); }
+.rating-cnt { font-size: 12px; color: var(--text3); }
+
+.price-row {
+  display: flex;
+  align-items: baseline;
+  gap: 7px;
+  margin-bottom: 8px;
+}
+
+.price { font-size: 20px; font-weight: 700; color: var(--text); }
+.old-price { font-size: 13px; color: var(--text3); text-decoration: line-through; }
+.save-badge { font-size: 11px; background: #fef2f2; color: var(--danger); font-weight: 600; padding: 2px 6px; border-radius: 4px; }
+
+.stock-row {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+.stock-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--success); }
+.stock-dot.low { background: var(--danger); }
+.stock-text { color: var(--text2); }
+.stock-text.low { color: var(--danger); font-weight: 600; }
+
+.card-actions { display: flex; gap: 8px; }
+
+.btn-order {
+  flex: 1;
+  padding: 10px;
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background .2s;
+}
+
+.btn-order:hover { background: var(--accent-hover); }
+
+.btn-icon {
+  width: 38px;
+  height: 38px;
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  cursor: pointer;
+  transition: .15s;
+  flex-shrink: 0;
+}
+
+.btn-icon:hover { background: var(--border); }
+
+/* LIST VIEW CARD */
+.products.list-view .card {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+}
+
+.products.list-view .card-media img { height: 160px; }
+.products.list-view .card-body { display: flex; flex-direction: column; }
+.products.list-view .card-actions { margin-top: auto; }
+
+/* ─── EMPTY ─── */
+.empty {
+  grid-column: 1/-1;
+  text-align: center;
+  padding: 80px 20px;
+  color: var(--text2);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+.empty h3 { font-size: 18px; margin-bottom: 8px; color: var(--text); }
+
+/* ─── MODAL ─── */
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,.55);
+  backdrop-filter: blur(4px);
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  z-index: 900;
+}
+
+.modal-content {
+  background: var(--surface);
+  width: 100%;
+  max-width: 860px;
+  border-radius: 20px;
+  overflow: hidden;
+  position: relative;
+  max-height: 92vh;
+  overflow-y: auto;
+  box-shadow: 0 25px 60px rgba(0,0,0,.2);
+}
+
+.modal-close {
+  position: absolute;
+  top: 14px; right: 14px;
+  width: 34px; height: 34px;
+  border-radius: 50%;
+  background: rgba(17,24,39,.08);
+  border: none;
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text);
+  transition: background .15s;
+}
+
+.modal-close:hover { background: rgba(17,24,39,.15); }
+
+.modal-body { display: grid; grid-template-columns: 1fr 1fr; }
+
+.modal-img { overflow: hidden; position: relative; }
+.modal-img img { width: 100%; height: 100%; object-fit: cover; display: block; min-height: 360px; }
+
+.modal-img-badge {
+  position: absolute;
+  bottom: 14px; left: 14px;
+  background: rgba(0,0,0,.55);
+  backdrop-filter: blur(4px);
+  color: #fff;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.modal-info { padding: 28px; overflow-y: auto; }
+
+.modal-cat { font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: .5px; color: var(--accent); margin-bottom: 6px; }
+.modal-info h2 { font-size: 20px; font-weight: 700; margin-bottom: 10px; padding-right: 30px; line-height: 1.3; }
+
+.modal-desc { font-size: 14px; color: var(--text2); line-height: 1.7; margin-bottom: 16px; }
+
+.modal-specs { border-top: 1px solid var(--border); padding-top: 14px; margin-bottom: 16px; }
+.spec-row { display: flex; justify-content: space-between; padding: 7px 0; border-bottom: 1px solid var(--border); font-size: 13px; }
+.spec-key { color: var(--text2); }
+.spec-val { font-weight: 500; }
+
+.order-box { background: var(--surface2); border-radius: var(--radius); padding: 18px; }
+.order-box h4 { font-size: 14px; font-weight: 600; margin-bottom: 12px; }
+
+.form-field { margin-bottom: 10px; }
+.form-field label { display: block; font-size: 12px; font-weight: 600; color: var(--text2); margin-bottom: 4px; }
+.form-field input, .form-field textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-family: inherit;
+  font-size: 14px;
+  background: var(--surface);
+  color: var(--text);
+  outline: none;
+  transition: border-color .15s;
+}
+.form-field input:focus, .form-field textarea:focus { border-color: var(--accent); }
+.form-field textarea { resize: none; height: 70px; }
+
+/* ─── PROMO BANNER ─── */
+.promo-section { max-width: 1440px; margin: 0 auto 24px; padding: 0 24px; }
+
+.promo-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 16px; }
+
+.promo-card {
+  border-radius: var(--radius);
+  overflow: hidden;
+  position: relative;
+  min-height: 160px;
+  display: flex;
+  align-items: flex-end;
+  padding: 20px;
+  text-decoration: none;
+}
+
+.promo-card::before { content: ''; position: absolute; inset: 0; }
+
+.promo-main { background: linear-gradient(135deg, #14532d, #166534); }
+.promo-b { background: linear-gradient(135deg, #1a1a1a, #1f2e1f); }
+.promo-c { background: linear-gradient(135deg, #0d2110, #1a3a20); }
+
+.promo-emoji {
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 56px;
+  opacity: .25;
+}
+
+.promo-card-content { position: relative; z-index: 1; }
+.promo-card-tag { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .6px; color: rgba(255,255,255,.5); margin-bottom: 4px; }
+.promo-card-title { font-family: 'Space Grotesk', sans-serif; font-size: 18px; font-weight: 700; color: #fff; line-height: 1.2; }
+.promo-card-sub { font-size: 12px; color: rgba(255,255,255,.55); margin-top: 4px; }
+
+/* ─── FOOTER ─── */
+footer {
+  background: #0d1117;
+  color: rgba(255,255,255,.7);
+  padding: 48px 24px 32px;
+  margin-top: 60px;
+}
+
+.footer-inner {
+  max-width: 1440px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.footer-logo { font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 700; color: #fff; margin-bottom: 10px; }
+.footer-logo span { color: #16a34a; }
+.footer-desc { font-size: 13px; line-height: 1.7; max-width: 260px; }
+.footer-contacts { margin-top: 16px; font-size: 13px; }
+.footer-contacts a { color: var(--tg); text-decoration: none; }
+
+.footer-col h4 { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .6px; color: rgba(255,255,255,.35); margin-bottom: 14px; }
+.footer-links { list-style: none; }
+.footer-links li { margin-bottom: 8px; }
+.footer-links a { color: rgba(255,255,255,.6); font-size: 13px; text-decoration: none; transition: color .15s; }
+.footer-links a:hover { color: #fff; }
+
+.footer-bottom {
+  max-width: 1440px;
+  margin: auto;
+  padding-top: 24px;
+  border-top: 1px solid rgba(255,255,255,.07);
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: rgba(255,255,255,.3);
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+/* ─── RESPONSIVE ─── */
+@media(max-width: 1100px) {
+  .hero-inner { grid-template-columns: 1fr; }
+  .hero-stats { grid-template-columns: repeat(4, 1fr); max-width: 520px; }
+  .footer-inner { grid-template-columns: 1fr 1fr; }
+  .promo-grid { grid-template-columns: 1fr 1fr; }
+  .promo-main { grid-column: span 2; }
+}
+
+@media(max-width: 768px) {
+  .main-layout { flex-direction: column; }
+  .sidebar { width: 100%; position: static; }
+  .modal-body { grid-template-columns: 1fr; }
+  .hero h1 { font-size: 30px; }
+  .hero-stats { grid-template-columns: repeat(2, 1fr); }
+  .trust-item { min-width: 50%; }
+  .promo-grid { grid-template-columns: 1fr; }
+  .promo-main { grid-column: span 1; }
+  .footer-inner { grid-template-columns: 1fr; }
+  .products.list-view .card { grid-template-columns: 1fr; }
+  .products.list-view .card-media img { height: 200px; }
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+<div class="header-inner">
+  <div class="logo">BEST<span>-OPTOM</span></div>
+  <div class="header-search">
+    <span class="search-icon">🔍</span>
+    <input type="text" id="search" placeholder="Поиск запчастей, модели телефона...">
+  </div>
+  <div class="header-actions">
+    <a class="btn-tg" href="https://t.me/dardor34387" target="_blank">
+      ✈️ Telegram
+    </a>
+  </div>
+</div>
+</header>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+<div class="navbar-inner">
+  <button class="nav-item active" onclick="filterCategory('all',this)">
+    <span class="nav-icon">📦</span> Все товары
+  </button>
+  <button class="nav-item" onclick="filterCategory('Дисплеи',this)">
+    <span class="nav-icon">📱</span> Дисплеи
+  </button>
+  <button class="nav-item" onclick="filterCategory('АКБ',this)">
+    <span class="nav-icon">🔋</span> АКБ
+  </button>
+  <button class="nav-item" onclick="filterCategory('Камеры',this)">
+    <span class="nav-icon">📷</span> Камеры
+  </button>
+  <button class="nav-item" onclick="filterCategory('Корпуса',this)">
+    <span class="nav-icon">🔩</span> Корпуса
+  </button>
+  <button class="nav-item" onclick="filterCategory('Стекла',this)">
+    <span class="nav-icon">🛡️</span> Стекла
+  </button>
+  <button class="nav-item" onclick="filterCategory('Шлейфы',this)">
+    <span class="nav-icon">⚡</span> Шлейфы
+  </button>
+  <button class="nav-item" onclick="filterCategory('Кнопки',this)">
+    <span class="nav-icon">🎛️</span> Кнопки
+  </button>
+  <button class="nav-item" onclick="filterCategory('Разъёмы',this)">
+    <span class="nav-icon">🔌</span> Разъёмы
+  </button>
+  <button class="nav-item" onclick="filterCategory('Динамики',this)">
+    <span class="nav-icon">🔊</span> Динамики
+  </button>
+</div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+<div class="hero-inner">
+  <div>
+    <div class="hero-tag">Оптовый склад · Узбекистан</div>
+    <h1>Запчасти для <em>смартфонов</em> оптом</h1>
+    <p class="hero-sub">Дисплеи, АКБ, камеры, корпуса, шлейфы и комплектующие для iPhone, Samsung, Xiaomi и других марок. Быстрая отправка, конкурентные цены.</p>
+    <div class="hero-cta">
+      <a href="https://t.me/dardor34387" target="_blank" class="btn-primary">✈️ Написать в Telegram</a>
+      <button class="btn-outline" onclick="document.querySelector('.main-layout').scrollIntoView({behavior:'smooth'})">Смотреть каталог →</button>
+    </div>
+  </div>
+  <div class="hero-stats">
+    <div class="stat-card">
+      <div class="stat-num">8<span>000+</span></div>
+      <div class="stat-label">позиций в каталоге</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-num">12<span>+</span></div>
+      <div class="stat-label">брендов в наличии</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-num">1<span>д</span></div>
+      <div class="stat-label">срок отправки заказа</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-num">5<span>лет</span></div>
+      <div class="stat-label">на рынке запчастей</div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+<div class="trust-inner">
+  <div class="trust-item">
+    <div class="trust-icon">🚚</div>
+    <div class="trust-text">
+      <strong>Отправка в день заказа</strong>
+      <span>При заказе до 15:00</span>
+    </div>
+  </div>
+  <div class="trust-item">
+    <div class="trust-icon">✅</div>
+    <div class="trust-text">
+      <strong>Гарантия качества</strong>
+      <span>Возврат бракованных деталей</span>
+    </div>
+  </div>
+  <div class="trust-item">
+    <div class="trust-icon">💰</div>
+    <div class="trust-text">
+      <strong>Оптовые цены</strong>
+      <span>Скидки от объёма заказа</span>
+    </div>
+  </div>
+  <div class="trust-item">
+    <div class="trust-icon">📞</div>
+    <div class="trust-text">
+      <strong>Поддержка 7 дней</strong>
+      <span>Telegram / WhatsApp</span>
+    </div>
+  </div>
+  <div class="trust-item">
+    <div class="trust-icon">📦</div>
+    <div class="trust-text">
+      <strong>Безопасная упаковка</strong>
+      <span>Хрупкие детали защищены</span>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- BRANDS -->
+<div class="brands-section">
+<div class="brands-inner">
+  <div class="brands-label">Марки телефонов</div>
+  <div class="brands-list" id="brandsList">
+    <button class="brand-pill active" onclick="filterBrand('all',this)">Все бренды</button>
+    <button class="brand-pill" onclick="filterBrand('iPhone',this)">Apple iPhone</button>
+    <button class="brand-pill" onclick="filterBrand('Samsung',this)">Samsung</button>
+    <button class="brand-pill" onclick="filterBrand('Xiaomi',this)">Xiaomi</button>
+    <button class="brand-pill" onclick="filterBrand('Redmi',this)">Redmi</button>
+    <button class="brand-pill" onclick="filterBrand('Huawei',this)">Huawei</button>
+    <button class="brand-pill" onclick="filterBrand('OPPO',this)">OPPO</button>
+    <button class="brand-pill" onclick="filterBrand('Vivo',this)">Vivo</button>
+    <button class="brand-pill" onclick="filterBrand('Realme',this)">Realme</button>
+    <button class="brand-pill" onclick="filterBrand('OnePlus',this)">OnePlus</button>
+    <button class="brand-pill" onclick="filterBrand('Nokia',this)">Nokia</button>
+  </div>
+</div>
+</div>
+
+<!-- PROMO BANNERS -->
+<div class="promo-section" style="margin-top:24px">
+<div class="promo-grid">
+  <div class="promo-card promo-main" onclick="filterCategory('Дисплеи',null)">
+    <div class="promo-emoji">📱</div>
+    <div class="promo-card-content">
+      <div class="promo-card-tag">Хиты сезона</div>
+      <div class="promo-card-title">Дисплеи OLED и LCD<br>для популярных моделей</div>
+      <div class="promo-card-sub">iPhone 12–15, Samsung S21–S24 и другие</div>
+    </div>
+  </div>
+  <div class="promo-card promo-b" onclick="filterCategory('АКБ',null)">
+    <div class="promo-emoji">🔋</div>
+    <div class="promo-card-content">
+      <div class="promo-card-tag">Акция</div>
+      <div class="promo-card-title">АКБ от 850 ₽</div>
+      <div class="promo-card-sub">При заказе от 10 шт.</div>
+    </div>
+  </div>
+  <div class="promo-card promo-c" onclick="filterCategory('Камеры',null)">
+    <div class="promo-emoji">📷</div>
+    <div class="promo-card-content">
+      <div class="promo-card-tag">Новинки</div>
+      <div class="promo-card-title">Камеры iPhone 15 Pro</div>
+      <div class="promo-card-sub">Оригинальное качество</div>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- MAIN LAYOUT -->
+<div class="main-layout">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+
+    <div class="sidebar-card">
+      <div class="sidebar-title">Категории</div>
+      <button class="cat-btn active" onclick="filterCategory('all',this)"><span class="cat-icon">📦</span>Все товары<span class="cat-count">8000+</span></button>
+      <button class="cat-btn" onclick="filterCategory('Дисплеи',this)"><span class="cat-icon">📱</span>Дисплеи<span class="cat-count">1800+</span></button>
+      <button class="cat-btn" onclick="filterCategory('АКБ',this)"><span class="cat-icon">🔋</span>Аккумуляторы<span class="cat-count">1200+</span></button>
+      <button class="cat-btn" onclick="filterCategory('Камеры',this)"><span class="cat-icon">📷</span>Камеры<span class="cat-count">950+</span></button>
+      <button class="cat-btn" onclick="filterCategory('Корпуса',this)"><span class="cat-icon">🔩</span>Корпуса<span class="cat-count">1100+</span></button>
+      <button class="cat-btn" onclick="filterCategory('Стекла',this)"><span class="cat-icon">🛡️</span>Стёкла / Тачскрин<span class="cat-count">800+</span></button>
+      <button class="cat-btn" onclick="filterCategory('Шлейфы',this)"><span class="cat-icon">⚡</span>Шлейфы<span class="cat-count">650+</span></button>
+      <button class="cat-btn" onclick="filterCategory('Кнопки',this)"><span class="cat-icon">🎛️</span>Кнопки / Power / Vol<span class="cat-count">420+</span></button>
+      <button class="cat-btn" onclick="filterCategory('Разъёмы',this)"><span class="cat-icon">🔌</span>Разъёмы зарядки<span class="cat-count">380+</span></button>
+      <button class="cat-btn" onclick="filterCategory('Динамики',this)"><span class="cat-icon">🔊</span>Динамики / Микрофоны<span class="cat-count">290+</span></button>
+    </div>
+
+    <div class="sidebar-card">
+      <div class="sidebar-title">Цена (₽)</div>
+      <div class="filter-row">
+        <div class="range-inputs">
+          <input type="number" id="priceMin" placeholder="от" oninput="render()">
+          <input type="number" id="priceMax" placeholder="до" oninput="render()">
+        </div>
+      </div>
+    </div>
+
+    <div class="sidebar-card">
+      <div class="sidebar-title">Наличие</div>
+      <div class="checkbox-list">
+        <label class="checkbox-item">
+          <input type="checkbox" id="filterInStock" onchange="render()">
+          Только в наличии
+        </label>
+        <label class="checkbox-item">
+          <input type="checkbox" id="filterDiscount" onchange="render()">
+          Только со скидкой
+        </label>
+        <label class="checkbox-item">
+          <input type="checkbox" id="filterHit" onchange="render()">
+          Хиты продаж
+        </label>
+      </div>
+    </div>
+
+    <div class="sidebar-card" style="background:#f0fdf4;border-color:#bbf7d0;">
+      <div style="font-size:13px;font-weight:600;margin-bottom:8px;color:#15803d;">💬 Нужна помощь?</div>
+      <div style="font-size:12px;color:#16a34a;line-height:1.6;margin-bottom:12px;">Не нашли нужную деталь? Напишите нам — подберём и закажем под вас.</div>
+      <a href="https://t.me/dardor34387" target="_blank" class="btn-tg" style="font-size:13px;padding:9px 14px;display:block;text-align:center;border-radius:8px;">✈️ Написать в Telegram</a>
+    </div>
+
+  </aside>
+
+  <!-- CONTENT -->
+  <div class="content">
+
+    <div class="toolbar">
+      <div class="results-count" id="resultsCount"></div>
+      <div class="toolbar-right">
+        <select id="sortSelect" class="sort-select" onchange="render()">
+          <option value="popular">По популярности</option>
+          <option value="price_asc">Сначала дешевле</option>
+          <option value="price_desc">Сначала дороже</option>
+          <option value="rating">По рейтингу</option>
+          <option value="new">Новинки</option>
+        </select>
+        <div class="view-toggle">
+          <button class="view-btn active" id="viewGrid" onclick="setView('grid')" title="Сетка">⊞</button>
+          <button class="view-btn" id="viewList" onclick="setView('list')" title="Список">☰</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="products" id="products"></div>
+
+  </div>
+</div>
+
+<!-- MODAL -->
+<div class="modal" id="modal">
+<div class="modal-content">
+  <button class="modal-close" onclick="closeModal()">×</button>
+  <div class="modal-body">
+    <div class="modal-img">
+      <img id="modalImg" alt="">
+      <div class="modal-img-badge" id="modalCatBadge"></div>
+    </div>
+    <div class="modal-info">
+      <div class="modal-cat" id="modalCat"></div>
+      <h2 id="modalTitle"></h2>
+      <div class="rating" id="modalRating"></div>
+      <div class="price-row" id="modalPrice"></div>
+      <div class="modal-desc" id="modalDesc"></div>
+      <div class="modal-specs" id="modalSpecs"></div>
+      <div class="order-box">
+        <h4>📋 Оформить заказ</h4>
+        <div class="form-field">
+          <label>Ваше имя</label>
+          <input id="orderName" placeholder="Иван Иванов" autocomplete="name">
+        </div>
+        <div class="form-field">
+          <label>Телефон / WhatsApp</label>
+          <input id="orderPhone" type="tel" placeholder="+7 900 000 00 00" autocomplete="tel">
+        </div>
+        <div class="form-field">
+          <label>Количество (шт.)</label>
+          <input id="orderQty" type="number" min="1" value="1">
+        </div>
+        <div class="form-field">
+          <label>Комментарий</label>
+          <textarea id="orderComment" placeholder="Модель телефона, цвет, дополнительные детали..."></textarea>
+        </div>
+        <button class="btn-tg" style="width:100%;justify-content:center;padding:13px;" onclick="sendOrder()">
+          ✈️ Отправить заказ в Telegram
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- FOOTER -->
+<!-- CONTACTS SECTION -->
+<section style="background:#fff;border-top:1px solid #e4e8ef;padding:48px 24px;">
+<div style="max-width:1440px;margin:auto;">
+  <div style="text-align:center;margin-bottom:36px;">
+    <div style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:#9ca3af;margin-bottom:8px;">Связаться с нами</div>
+    <h2 style="font-family:'Space Grotesk',sans-serif;font-size:32px;font-weight:700;color:#111827;">Контактная информация</h2>
+    <p style="color:#6b7280;margin-top:8px;font-size:16px;">Напишите нам — ответим в течение 15 минут</p>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;max-width:960px;margin:auto;">
+    
+    <a href="https://t.me/dardor34387" target="_blank" style="text-decoration:none;display:flex;flex-direction:column;align-items:center;gap:12px;padding:28px 20px;background:#f0fdf4;border:1px solid #bbf7d0;border-radius:16px;transition:.2s;" onmouseover="this.style.boxShadow='0 8px 24px rgba(22,163,74,.15)'" onmouseout="this.style.boxShadow='none'">
+      <div style="width:56px;height:56px;background:#229ed9;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:28px;">✈️</div>
+      <div style="text-align:center;">
+        <div style="font-weight:700;font-size:16px;color:#111827;margin-bottom:4px;">Telegram</div>
+        <div style="color:#229ed9;font-size:15px;font-weight:600;">@dardor34387</div>
+        <div style="color:#6b7280;font-size:12px;margin-top:4px;">Ответим быстро</div>
+      </div>
+    </a>
+
+    <a href="https://wa.me/998901234567" target="_blank" style="text-decoration:none;display:flex;flex-direction:column;align-items:center;gap:12px;padding:28px 20px;background:#f0fdf4;border:1px solid #bbf7d0;border-radius:16px;transition:.2s;" onmouseover="this.style.boxShadow='0 8px 24px rgba(22,163,74,.15)'" onmouseout="this.style.boxShadow='none'">
+      <div style="width:56px;height:56px;background:#25d366;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:28px;">💬</div>
+      <div style="text-align:center;">
+        <div style="font-weight:700;font-size:16px;color:#111827;margin-bottom:4px;">WhatsApp</div>
+        <div style="color:#25d366;font-size:15px;font-weight:600;">+998 90 123 45 67</div>
+        <div style="color:#6b7280;font-size:12px;margin-top:4px;">Звонки и сообщения</div>
+      </div>
+    </a>
+
+    <div style="display:flex;flex-direction:column;align-items:center;gap:12px;padding:28px 20px;background:#f0fdf4;border:1px solid #bbf7d0;border-radius:16px;">
+      <div style="width:56px;height:56px;background:#f97316;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:28px;">📍</div>
+      <div style="text-align:center;">
+        <div style="font-weight:700;font-size:16px;color:#111827;margin-bottom:4px;">Адрес склада</div>
+        <div style="color:#111827;font-size:14px;font-weight:600;">Самарканд, Узбекистан</div>
+        <div style="color:#6b7280;font-size:12px;margin-top:4px;">Самовывоз по договорённости</div>
+      </div>
+    </div>
+
+    <div style="display:flex;flex-direction:column;align-items:center;gap:12px;padding:28px 20px;background:#f0fdf4;border:1px solid #bbf7d0;border-radius:16px;">
+      <div style="width:56px;height:56px;background:#8b5cf6;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:28px;">⏰</div>
+      <div style="text-align:center;">
+        <div style="font-weight:700;font-size:16px;color:#111827;margin-bottom:4px;">Режим работы</div>
+        <div style="color:#111827;font-size:14px;font-weight:600;">Пн – Сб: 9:00 – 20:00</div>
+        <div style="color:#6b7280;font-size:12px;margin-top:4px;">Вс: 10:00 – 17:00</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+</section>
+
+<footer>
+<div class="footer-inner">
+  <div>
+    <div class="footer-logo">BEST<span>-OPTOM</span></div>
+    <div class="footer-desc">Оптовый склад запчастей для мобильных устройств. Работаем с сервисными центрами, мастерскими и предпринимателями.</div>
+    <div class="footer-contacts" style="line-height:2;">
+      📱 Telegram: <a href="https://t.me/dardor34387" target="_blank">@dardor34387</a><br>
+      💬 WhatsApp: <a href="https://wa.me/998901234567" target="_blank">+998 90 123 45 67</a><br>
+      📧 Email: <a href="mailto:bestoptom@gmail.com" style="color:rgba(255,255,255,.5)">bestoptom@gmail.com</a><br>
+      📍 Самарканд, Узбекистан
+    </div>
+  </div>
+  <div class="footer-col">
+    <h4>Каталог</h4>
+    <ul class="footer-links">
+      <li><a href="#">Дисплеи</a></li>
+      <li><a href="#">Аккумуляторы</a></li>
+      <li><a href="#">Камеры</a></li>
+      <li><a href="#">Корпуса</a></li>
+      <li><a href="#">Шлейфы</a></li>
+      <li><a href="#">Разъёмы</a></li>
+    </ul>
+  </div>
+  <div class="footer-col">
+    <h4>Бренды</h4>
+    <ul class="footer-links">
+      <li><a href="#">Apple iPhone</a></li>
+      <li><a href="#">Samsung</a></li>
+      <li><a href="#">Xiaomi / Redmi</a></li>
+      <li><a href="#">Huawei</a></li>
+      <li><a href="#">OPPO / Vivo</a></li>
+      <li><a href="#">Realme</a></li>
+    </ul>
+  </div>
+  <div class="footer-col">
+    <h4>Информация</h4>
+    <ul class="footer-links">
+      <li><a href="#">О компании</a></li>
+      <li><a href="#">Условия оплаты</a></li>
+      <li><a href="#">Доставка</a></li>
+      <li><a href="#">Гарантия</a></li>
+      <li><a href="#">Контакты</a></li>
+    </ul>
+  </div>
+</div>
+<div class="footer-bottom">
+  <div>© 2025 BEST-OPTOM — Оптовый склад запчастей</div>
+  <div>Telegram: @dardor34387</div>
+</div>
+</footer>
+
+<script>
+const TELEGRAM_USERNAME = "dardor34387";
+
+const BRANDS = ['iPhone','Samsung','Xiaomi','Redmi','Huawei','OPPO','Vivo','Realme','OnePlus','Nokia'];
+
+const CATEGORIES = ["Дисплеи","АКБ","Камеры","Корпуса","Стекла","Шлейфы","Кнопки","Разъёмы","Динамики"];
+
+const CAT_ICONS = {
+  "Дисплеи":"📱","АКБ":"🔋","Камеры":"📷","Корпуса":"🔩",
+  "Стекла":"🛡️","Шлейфы":"⚡","Кнопки":"🎛️","Разъёмы":"🔌","Динамики":"🔊"
+};
+
+const CAT_LABELS = {
+  "Дисплеи":"Дисплей","АКБ":"Аккумулятор","Камеры":"Камера","Корпуса":"Корпус",
+  "Стекла":"Защитное стекло","Шлейфы":"Шлейф","Кнопки":"Кнопка","Разъёмы":"Разъём зарядки","Динамики":"Динамик"
+};
+
+const DESCRIPTIONS = {
+  "Дисплеи": [
+    "Оригинальный OLED-дисплей с идеальной цветопередачей. Подходит для замены разбитого или неработающего экрана. Полный комплект с тачскрином.",
+    "LCD-матрица высокого разрешения. Чёткое изображение, без засветок и мёртвых пикселей. Совместима с оригинальными рамками.",
+    "Дисплейный модуль в сборе с рамкой. Упрощает монтаж — не требует пересборки корпуса. Проверен перед отправкой.",
+    "AMOLED-экран с глубоким чёрным цветом и насыщенной цветопередачей. Яркость 600+ нит, угол обзора 178°.",
+  ],
+  "АКБ": [
+    "Литий-ионный аккумулятор с ёмкостью, соответствующей оригиналу. Восстанавливает полноценный заряд смартфона до 100%.",
+    "Аккумулятор повышенной ёмкости. Держит заряд на 15–20% дольше стандартного. Со встроенной платой защиты от перезаряда.",
+    "Оригинальная АКБ в идеальном состоянии. Прошла тест ёмкости — более 95% от номинала. Циклов заряда менее 50.",
+    "Аккумулятор класса OEM. Полностью совместим с системой управления зарядом телефона. Безопасный и надёжный.",
+  ],
+  "Камеры": [
+    "Основная камера в сборе с автофокусом и OIS. Чёткие снимки даже при слабом освещении. Протестирована перед отправкой.",
+    "Фронтальная камера с модулем Face ID / распознавания лица. Оригинальное стекло объектива без царапин.",
+    "Модуль телефото-камеры с оптическим зумом 3x. Сохраняет все функции портретного режима.",
+    "Сверхширокоугольная камера 120°. Совместима с оригинальным ПО. Без битых пикселей, качество проверено.",
+  ],
+  "Корпуса": [
+    "Оригинальный корпус / задняя крышка без следов использования. Точная геометрия, все кнопки и порты на месте.",
+    "Алюминиевая рамка в сборе с кнопками. Подходит для восстановления после падения или механических повреждений.",
+    "Задняя панель из стекла с логотипом. Качественное стекло без трещин, краска не выгорела.",
+    "Полный корпус в сборе (передняя рамка + задняя крышка). Оригинальный цвет и покрытие.",
+  ],
+  "Стекла": [
+    "Закалённое стекло для защиты экрана. Толщина 0.33 мм, твёрдость 9H. Идеальная прозрачность, олеофобное покрытие.",
+    "Тачскрин-стекло в сборе с клеем OCA. Упрощает замену разбитого дисплея без полного модуля.",
+    "Антибликовое матовое стекло. Снижает отблески при ярком освещении. Сенсорный отклик без задержек.",
+    "Стекло с закруглёнными краями для плотного прилегания. Не поднимается по бокам, нет воздушных пузырей.",
+  ],
+  "Шлейфы": [
+    "Шлейф дисплея / тачскрина. Устраняет потерю чувствительности и мигание экрана. Гибкий, износостойкий.",
+    "Шлейф кнопки Home с датчиком отпечатка. Полностью восстанавливает функцию Touch ID.",
+    "Шлейф зарядки и микрофона. Решает проблему медленной зарядки и слабого сигнала микрофона.",
+    "Шлейф камеры / вспышки. Устраняет ошибку камеры и неработающий фонарик.",
+  ],
+  "Кнопки": [
+    "Кнопка питания (Power) в сборе. Чёткий тактильный отклик, полная совместимость с оригинальным шлейфом.",
+    "Кнопки громкости (Volume Up/Down). Не залипают, нет люфта. Точное соответствие оригиналу.",
+    "Кнопка Home с вибромотором. Восстанавливает функцию нажатия и вибрацию при Touch ID.",
+    "Переключатель Mute (беззвучный режим). Металлический рычажок, долговечная механика.",
+  ],
+  "Разъёмы": [
+    "Разъём Lightning / USB-C для зарядки и передачи данных. Устраняет проблему необнаружения зарядного кабеля.",
+    "Модуль зарядного порта с микрофоном и антенной в сборе. Комплексное решение для сложных случаев.",
+    "Коннектор SIM-лотка. Устраняет ошибку 'SIM не обнаружена'. Совместим с оригинальным держателем карты.",
+    "Разъём MicroUSB + плата. Ремонт телефонов Xiaomi, Samsung и Huawei старых серий.",
+  ],
+  "Динамики": [
+    "Верхний / нижний динамик. Восстанавливает громкость и чистоту звука. Нет хрипов при максимальной громкости.",
+    "Слуховой динамик (в ухо). Устраняет тихий или искажённый звук во время звонков.",
+    "Вибромотор (тапик). Восстанавливает вибрацию уведомлений и тактильный отклик клавиатуры.",
+    "Основной громкоговоритель Stereo. Подходит для iPhone с стерео-системой. Полная мощность на всех частотах.",
+  ],
+};
+
+const CAT_IMG = {
+  "Дисплеи":  [1388947,196653,11921157,10963256,788946,812264],
+  "АКБ":      [32942100,6755075,6755053,31862953,4682894,9714446],
+  "Камеры":   [36068865,4574587,13361462,719399,1148820,2582928],
+  "Корпуса":  [1670768,374117,7742552,19557526,3756879,699122],
+  "Стекла":   [288479,16658257,11591913,31862950,1295653,3643855],
+  "Шлейфы":  [1148820,574069,1181605,1181395,2148217,3178818],
+  "Кнопки":  [574069,1181605,3178818,2148217,1181395,3292407],
+  "Разъёмы": [3292407,788946,812264,4682894,9714446,2582928],
+  "Динамики":[2582928,3756879,699122,1295653,3643855,288479],
+};
+
+// Real phone parts images from Unsplash (free, no key needed)
+const REAL_IMAGES = {
+  "Дисплеи": [
+    "https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb?w=600&q=80",
+    "https://images.unsplash.com/photo-1605236453806-6ff36851218e?w=600&q=80",
+    "https://images.unsplash.com/photo-1616348436168-de43ad0db179?w=600&q=80",
+    "https://images.unsplash.com/photo-1574944985070-8f3ebc6b79d2?w=600&q=80",
+    "https://images.unsplash.com/photo-1610945264803-c22b62d2a7b3?w=600&q=80",
+    "https://images.unsplash.com/photo-1587840171670-8b850147754e?w=600&q=80",
+  ],
+  "АКБ": [
+    "https://images.unsplash.com/photo-1619961602105-16fa2a5465c2?w=600&q=80",
+    "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?w=600&q=80",
+    "https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?w=600&q=80",
+    "https://images.unsplash.com/photo-1584568694244-14fbdf83bd30?w=600&q=80",
+    "https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?w=600&q=80",
+    "https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=600&q=80",
+  ],
+  "Камеры": [
+    "https://images.unsplash.com/photo-1512054502232-10a0a035d672?w=600&q=80",
+    "https://images.unsplash.com/photo-1567581935884-3349723552ca?w=600&q=80",
+    "https://images.unsplash.com/photo-1581570688438-aff8fd98e98a?w=600&q=80",
+    "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=600&q=80",
+    "https://images.unsplash.com/photo-1580927752452-89d86da3fa0a?w=600&q=80",
+    "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?w=600&q=80",
+  ],
+  "Корпуса": [
+    "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600&q=80",
+    "https://images.unsplash.com/photo-1592664474574-b993ded4c748?w=600&q=80",
+    "https://images.unsplash.com/photo-1565849904461-04a58ad377e0?w=600&q=80",
+    "https://images.unsplash.com/photo-1586495777744-4e6232bf2176?w=600&q=80",
+    "https://images.unsplash.com/photo-1580894742597-87bc8789db3d?w=600&q=80",
+    "https://images.unsplash.com/photo-1601972602237-8c79241e468b?w=600&q=80",
+  ],
+  "Стекла": [
+    "https://images.unsplash.com/photo-1601972602237-8c79241e468b?w=600&q=80",
+    "https://images.unsplash.com/photo-1580894742597-87bc8789db3d?w=600&q=80",
+    "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600&q=80",
+    "https://images.unsplash.com/photo-1574944985070-8f3ebc6b79d2?w=600&q=80",
+    "https://images.unsplash.com/photo-1610945264803-c22b62d2a7b3?w=600&q=80",
+    "https://images.unsplash.com/photo-1605236453806-6ff36851218e?w=600&q=80",
+  ],
+  "Шлейфы": [
+    "https://images.unsplash.com/photo-1597424216809-3ba9864aeb18?w=600&q=80",
+    "https://images.unsplash.com/photo-1518770660439-4636190af475?w=600&q=80",
+    "https://images.unsplash.com/photo-1562408590-e32931084e23?w=600&q=80",
+    "https://images.unsplash.com/photo-1601084881623-cdf9a8ea242c?w=600&q=80",
+    "https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=600&q=80",
+    "https://images.unsplash.com/photo-1555617981-dac3880eac6e?w=600&q=80",
+  ],
+  "Кнопки": [
+    "https://images.unsplash.com/photo-1555617981-dac3880eac6e?w=600&q=80",
+    "https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=600&q=80",
+    "https://images.unsplash.com/photo-1518770660439-4636190af475?w=600&q=80",
+    "https://images.unsplash.com/photo-1597424216809-3ba9864aeb18?w=600&q=80",
+    "https://images.unsplash.com/photo-1562408590-e32931084e23?w=600&q=80",
+    "https://images.unsplash.com/photo-1601084881623-cdf9a8ea242c?w=600&q=80",
+  ],
+  "Разъёмы": [
+    "https://images.unsplash.com/photo-1562408590-e32931084e23?w=600&q=80",
+    "https://images.unsplash.com/photo-1601084881623-cdf9a8ea242c?w=600&q=80",
+    "https://images.unsplash.com/photo-1597424216809-3ba9864aeb18?w=600&q=80",
+    "https://images.unsplash.com/photo-1518770660439-4636190af475?w=600&q=80",
+    "https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=600&q=80",
+    "https://images.unsplash.com/photo-1555617981-dac3880eac6e?w=600&q=80",
+  ],
+  "Динамики": [
+    "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=600&q=80",
+    "https://images.unsplash.com/photo-1545127398-14699f92334b?w=600&q=80",
+    "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&q=80",
+    "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80",
+    "https://images.unsplash.com/photo-1572536147248-ac59a8abfa4b?w=600&q=80",
+    "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=600&q=80",
+  ],
+};
+
+function pImg(id){ return "https://images.pexels.com/photos/"+id+"/pexels-photo-"+id+".jpeg?auto=compress&cs=tinysrgb&w=600"; }
+
+// Generate product specs per category
+function makeSpecs(cat, brand, model) {
+  const m = {
+    "Дисплеи": [["Тип матрицы","OLED / LCD"],["Разрешение","2532×1170 px"],["Яркость","600 нит"],["Цветовое покрытие","DCI-P3 100%"],["Совместимость", brand+" "+model]],
+    "АКБ":     [["Ёмкость","3227–4352 мАч"],["Напряжение","3.82 В"],["Тип","Li-Ion"],["Циклов","< 50"],["Совместимость", brand+" "+model]],
+    "Камеры":  [["Разрешение","12–50 Мп"],["Диафрагма","f/1.5–f/2.4"],["Автофокус","Фазовый PDAF"],["OIS","Есть"],["Совместимость", brand+" "+model]],
+    "Корпуса": [["Материал","Алюминий / Стекло"],["Цвет","Оригинальный"],["В сборе","Да"],["Кнопки","Включены"],["Совместимость", brand+" "+model]],
+    "Стекла":  [["Твёрдость","9H"],["Толщина","0.33 мм"],["Покрытие","Олеофобное"],["Тип","Закалённое"],["Совместимость", brand+" "+model]],
+    "Шлейфы": [["Тип разъёма","ZIF / MHF"],["Длина","4–12 см"],["Контакты","Позолота"],["Толщина","0.1 мм"],["Совместимость", brand+" "+model]],
+    "Кнопки":  [["Тип","Тактильная"],["Ресурс","200 000+ нажатий"],["Покрытие","Никель"],["С шлейфом","Да"],["Совместимость", brand+" "+model]],
+    "Разъёмы":[["Стандарт","USB-C / Lightning"],["Контакты","Позолота 24К"],["С микрофоном","Да"],["С антенной","Да"],["Совместимость", brand+" "+model]],
+    "Динамики":[["Мощность","1–2 Вт"],["Частота","20–20000 Гц"],["Импеданс","8 Ом"],["Тип","Неодимовый"],["Совместимость", brand+" "+model]],
+  };
+  return m[cat] || [];
+}
+
+const MODELS = {
+  "iPhone":  ["11","12","12 Pro","13","13 Pro","14","14 Pro","15","15 Pro","XR","XS","SE"],
+  "Samsung": ["A52","A53","A54","S21","S22","S23","S24","A34","A14","M53","M54","A73"],
+  "Xiaomi":  ["12","12T","13","13T","12 Lite","Poco X5","Poco F5","13 Lite"],
+  "Redmi":   ["Note 11","Note 12","Note 13","10C","12C","A2","Note 12 Pro"],
+  "Huawei":  ["P40","P50","Nova 9","Nova 10","Mate 40","Y90"],
+  "OPPO":    ["A57","A77","Reno 8","Reno 10","Find X5","A96"],
+  "Vivo":    ["Y22","Y35","Y76","V25","V27","X80"],
+  "Realme":  ["9","10","11","C55","C33","GT 3"],
+  "OnePlus": ["10 Pro","11","Nord 2","Nord CE 3","10T"],
+  "Nokia":   ["G21","G50","C21 Plus","X30","G22"],
+};
+
+const products = [];
+let pid = 1;
+
+CATEGORIES.forEach(cat => {
+  BRANDS.forEach(brand => {
+    const models = MODELS[brand] || ["Pro","Lite","Plus"];
+    models.forEach((model, mi) => {
+      const descs = DESCRIPTIONS[cat];
+      const desc = descs[mi % descs.length];
+      const basePrice = 800 + (mi * 120) + (CATEGORIES.indexOf(cat) * 200);
+      const discountPercent = pid % 6 === 0 ? (10 + (pid % 4) * 5) : 0;
+      const salePrice = discountPercent > 0 ? Math.round(basePrice*(100-discountPercent)/100/10)*10 : basePrice;
+      const rating = parseFloat(Math.min(5, (3.8 + (pid % 12) * 0.1)).toFixed(1));
+      const reviews = 10 + ((pid * 17) % 280);
+      const isHit = rating >= 4.8 && reviews >= 150;
+      const isNew = pid % 15 === 0;
+      const imgIds = REAL_IMAGES[cat] || CAT_IMG[cat];
+      const image = typeof imgIds[0] === 'string' ? imgIds[pid % imgIds.length] : pImg(imgIds[pid % imgIds.length]);
+      const stock = 5 + ((pid * 7) % 120);
+
+      products.push({
+        id: pid++, name: CAT_LABELS[cat] + " " + brand + " " + model,
+        fullName: brand + " " + model,
+        brand, category: cat, price: basePrice, discountPercent,
+        salePrice, rating, reviews, isHit, isNew, stock,
+        description: desc, image,
+        specs: makeSpecs(cat, brand, model),
+      });
+    });
+  });
+});
+
+let activeCategory = "all";
+let activeBrand = "all";
+let currentProduct = null;
+let viewMode = "grid";
+
+function setView(mode) {
+  viewMode = mode;
+  document.getElementById("viewGrid").classList.toggle("active", mode === "grid");
+  document.getElementById("viewList").classList.toggle("active", mode === "list");
+  document.getElementById("products").className = "products" + (mode === "list" ? " list-view" : "");
+  render();
+}
+
+function filterBrand(brand, btn) {
+  activeBrand = brand;
+  document.querySelectorAll(".brand-pill").forEach(b => b.classList.remove("active"));
+  if (btn) btn.classList.add("active");
+  render();
+}
+
+function filterCategory(cat, btn) {
+  activeCategory = cat;
+  document.querySelectorAll(".cat-btn").forEach(b => b.classList.remove("active"));
+  document.querySelectorAll(".nav-item").forEach(b => b.classList.remove("active"));
+  if (btn) btn.classList.add("active");
+  render();
+}
+
+function effectivePrice(item) { return item.discountPercent > 0 ? item.salePrice : item.price; }
+
+function formatPrice(v) { return v.toLocaleString("ru-RU"); }
+
+function starsHtml(r) {
+  let h = '<span class="stars">';
+  for (let i = 1; i <= 5; i++) h += `<span class="star${i <= Math.round(r) ? ' filled' : ''}">★</span>`;
+  return h + '</span>';
+}
+
+function getFiltered() {
+  const q = document.getElementById("search").value.trim().toLowerCase();
+  const pMin = parseFloat(document.getElementById("priceMin").value) || 0;
+  const pMax = parseFloat(document.getElementById("priceMax").value) || Infinity;
+  const onlyStock = document.getElementById("filterInStock").checked;
+  const onlyDiscount = document.getElementById("filterDiscount").checked;
+  const onlyHit = document.getElementById("filterHit").checked;
+
+  return products.filter(item => {
+    if (activeCategory !== "all" && item.category !== activeCategory) return false;
+    if (activeBrand !== "all" && item.brand !== activeBrand) return false;
+    if (q && !item.name.toLowerCase().includes(q)) return false;
+    const ep = effectivePrice(item);
+    if (ep < pMin || ep > pMax) return false;
+    if (onlyStock && item.stock < 1) return false;
+    if (onlyDiscount && item.discountPercent === 0) return false;
+    if (onlyHit && !item.isHit) return false;
+    return true;
+  });
+}
+
+function getSorted(arr) {
+  const s = document.getElementById("sortSelect").value;
+  const a = arr.slice();
+  if (s === "price_asc") a.sort((x,y) => effectivePrice(x) - effectivePrice(y));
+  else if (s === "price_desc") a.sort((x,y) => effectivePrice(y) - effectivePrice(x));
+  else if (s === "rating") a.sort((x,y) => y.rating - x.rating);
+  else if (s === "new") a.sort((x,y) => (y.isNew ? 1 : 0) - (x.isNew ? 1 : 0));
+  else a.sort((x,y) => (y.rating*1000+y.reviews)-(x.rating*1000+x.reviews));
+  return a;
+}
+
+function render() {
+  const box = document.getElementById("products");
+  const filtered = getFiltered();
+  const arr = getSorted(filtered).slice(0, 120);
+  document.getElementById("resultsCount").innerHTML = `Найдено: <strong>${filtered.length}</strong> товаров`;
+
+  if (arr.length === 0) {
+    box.innerHTML = '<div class="empty"><h3>😔 Ничего не найдено</h3><p>Попробуйте изменить фильтры или запрос</p></div>';
+    return;
+  }
+
+  box.innerHTML = arr.map(item => {
+    const ep = effectivePrice(item);
+    const priceHtml = item.discountPercent > 0
+      ? `<span class="old-price">${formatPrice(item.price)} ₽</span><span class="price">${formatPrice(item.salePrice)} ₽</span><span class="save-badge">−${item.discountPercent}%</span>`
+      : `<span class="price">${formatPrice(item.price)} ₽</span>`;
+
+    const badges = (item.isNew ? '<span class="badge badge-new">Новинка</span>' : item.isHit ? '<span class="badge badge-hit">Хит</span>' : '') +
+      (item.discountPercent > 0 ? `<span class="badge badge-discount">−${item.discountPercent}%</span>` : '');
+
+    const isLow = item.stock < 15;
+
+    return `
+    <div class="card" onclick="openProduct(${item.id})">
+      <div class="card-media">
+        <img src="${item.image}" alt="${item.name}" loading="lazy">
+        ${badges}
+      </div>
+      <div class="card-body">
+        <div class="card-cat">${CAT_ICONS[item.category] || ''} ${item.category}</div>
+        <h3>${item.name}</h3>
+        <div class="card-desc">${item.description}</div>
+        <div class="rating">${starsHtml(item.rating)}<span class="rating-num">${item.rating.toFixed(1)}</span><span class="rating-cnt">(${item.reviews})</span></div>
+        <div class="price-row">${priceHtml}</div>
+        <div class="stock-row">
+          <div class="stock-dot${isLow?' low':''}"></div>
+          <span class="stock-text${isLow?' low':''}">${isLow ? 'Осталось мало: '+item.stock+' шт.' : 'В наличии: '+item.stock+' шт.'}</span>
+        </div>
+        <div class="card-actions">
+          <button class="btn-order" onclick="event.stopPropagation();openProduct(${item.id})">Заказать</button>
+          <div class="btn-icon" onclick="event.stopPropagation();quickTg(${item.id})" title="Написать в Telegram">✈️</div>
+        </div>
+      </div>
+    </div>`;
+  }).join("");
+}
+
+function openProduct(id) {
+  currentProduct = products.find(p => p.id === id);
+  if (!currentProduct) return;
+  document.getElementById("modal").style.display = "flex";
+  document.getElementById("modalImg").src = currentProduct.image;
+  document.getElementById("modalImg").alt = currentProduct.name;
+  document.getElementById("modalCat").textContent = CAT_ICONS[currentProduct.category] + " " + currentProduct.category;
+  document.getElementById("modalCatBadge").textContent = currentProduct.brand;
+  document.getElementById("modalTitle").textContent = currentProduct.name;
+  document.getElementById("modalDesc").textContent = currentProduct.description;
+  document.getElementById("modalRating").innerHTML = starsHtml(currentProduct.rating) +
+    `<span class="rating-num">${currentProduct.rating.toFixed(1)}</span><span class="rating-cnt">(${currentProduct.reviews} отзывов)</span>`;
+  document.getElementById("modalPrice").innerHTML = currentProduct.discountPercent > 0
+    ? `<span class="old-price">${formatPrice(currentProduct.price)} ₽</span><span class="price">${formatPrice(currentProduct.salePrice)} ₽</span><span class="save-badge">−${currentProduct.discountPercent}%</span>`
+    : `<span class="price">${formatPrice(currentProduct.price)} ₽</span>`;
+  const specs = currentProduct.specs.map(([k,v]) => `<div class="spec-row"><span class="spec-key">${k}</span><span class="spec-val">${v}</span></div>`).join("");
+  document.getElementById("modalSpecs").innerHTML = specs;
+  ["orderName","orderPhone","orderComment"].forEach(id => document.getElementById(id).value = "");
+  document.getElementById("orderQty").value = "1";
+}
+
+function closeModal() {
+  document.getElementById("modal").style.display = "none";
+  currentProduct = null;
+}
+
+function quickTg(id) {
+  const p = products.find(x => x.id === id);
+  if (!p) return;
+  window.open("https://t.me/" + TELEGRAM_USERNAME + "?text=" + encodeURIComponent("Здравствуйте! Интересует: " + p.name + "\nЦена: " + formatPrice(effectivePrice(p)) + " ₽\nПожалуйста, уточните наличие."), "_blank");
+}
+
+function sendOrder() {
+  const name = document.getElementById("orderName").value.trim();
+  const phone = document.getElementById("orderPhone").value.trim();
+  const qty = document.getElementById("orderQty").value.trim() || "1";
+  const comment = document.getElementById("orderComment").value.trim();
+  if (!name || !phone) { alert("Укажите имя и телефон для связи."); return; }
+  if (!currentProduct) return;
+  let msg = "🛒 Новый заказ!\n\n";
+  msg += "Товар: " + currentProduct.name + "\n";
+  msg += "Цена: " + formatPrice(effectivePrice(currentProduct)) + " ₽\n";
+  msg += "Количество: " + qty + " шт.\n\n";
+  msg += "Покупатель: " + name + "\n";
+  msg += "Телефон: " + phone + "\n";
+  if (comment) msg += "Комментарий: " + comment + "\n";
+  window.open("https://t.me/" + TELEGRAM_USERNAME + "?text=" + encodeURIComponent(msg), "_blank");
+}
+
+document.getElementById("modal").addEventListener("click", function(e) { if (e.target === this) closeModal(); });
+document.addEventListener("keydown", e => { if (e.key === "Escape") closeModal(); });
+document.getElementById("search").addEventListener("input", render);
+
+render();
+</script>
+
+</body>
+</html>
